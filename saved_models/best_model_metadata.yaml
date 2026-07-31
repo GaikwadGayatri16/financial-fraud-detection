@@ -1,0 +1,24 @@
+best_model_name: Logistic Regression
+metrics:
+  Accuracy: 1.0
+  Balanced_Accuracy: 1.0
+  Best_Params: '{''C'': 1.0, ''solver'': ''liblinear''}'
+  F1_Score: 1.0
+  False_Negative_Rate: 0.0
+  False_Negatives: 0
+  False_Positive_Rate: 0.0
+  False_Positives: 0
+  MCC: 1.0
+  Memory_Usage_MB: 21.75
+  Model_Name: Logistic Regression
+  PR_AUC: 1.0
+  Precision: 1.0
+  Prediction_Time_Sec: 0.004
+  ROC_AUC: 1.0
+  Recall: 1.0
+  Sensitivity: 1.0
+  Specificity: 1.0
+  Training_Time_Sec: 0.8424
+  True_Negatives: 904
+  True_Positives: 96
+sampling_strategy: SMOTE

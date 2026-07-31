@@ -1,0 +1,31 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments & Virtual Envs
+.venv/
+venv/
+ENV/
+env/
+
+# Databases
+database/*.db
+
+# Large Datasets and compiled files
+enhanced_data/*.csv
+reports/*.pdf
+reports/*.xlsx
+reports/*.csv
+
+# Serialized Model files (large files)
+saved_models/*.pkl
+logs/
+*.log
+
+# OS and Editors
+.DS_Store
+.vscode/
+.idea/
+.streamlit/

@@ -1,0 +1,39 @@
+# Configuration file for Financial Fraud Detection Platform
+
+paths:
+  raw_data_path: "data/financial_fraud_detection_dataset.csv"
+  enhanced_data_path: "enhanced_data/enhanced_financial_fraud_dataset.csv"
+  saved_models_dir: "saved_models"
+  db_path: "database/fraud_predictions.db"
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+random_state: 42
+
+risk_weights:
+  customer: 0.10
+  location: 0.25
+  device: 0.25
+  merchant: 0.20
+  behaviour: 0.20
+
+models:
+  test_size: 0.2
+  cv_splits: 2
+  models_to_train:
+    - "Logistic Regression"
+    - "Decision Tree"
+    - "Random Forest"
+    - "Extra Trees"
+    - "Gradient Boosting"
+    - "AdaBoost"
+    - "XGBoost"
+    - "LightGBM"
+    - "CatBoost"
+    - "Support Vector Machine"
+    - "KNN"
+    - "Naive Bayes"
