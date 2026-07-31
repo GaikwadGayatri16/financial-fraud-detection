@@ -1,5 +1,10 @@
-import streamlit as st
+import sys
 import os
+
+# Append root directory to system path to resolve imports correctly on Streamlit Cloud
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import streamlit as st
 import pandas as pd
 from database.db_manager import DBManager
 
